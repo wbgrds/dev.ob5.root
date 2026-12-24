@@ -9,9 +9,59 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="stylesheet" href="/styles.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"ob5.dev","url":"https://ob5.dev/",
- "publisher":{"@type":"Organization","name":"WEBGUARDS UG (haftungsbeschränkt)","url":"https://webguards.de/","email":"post@webguards.de",
-  "address":{"@type":"PostalAddress","streetAddress":"Marieneher Str. 5","postalCode":"18069","addressLocality":"Rostock","addressCountry":"DE"}}}
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://ob5.dev/#org",
+   "name": "WEBGUARDS UG (haftungsbeschränkt)",
+   "alternateName": "WEBGUARDS",
+   "url": "https://webguards.de/",
+   "email": "post@webguards.de",
+   "telephone": "+49 381 2744385",
+   "vatID": "DE341956053",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Marieneher Str. 5",
+    "postalCode": "18069",
+    "addressLocality": "Rostock",
+    "addressCountry": "DE"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Olaf Scharfenberg"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://ob5.dev/#website",
+   "name": "ob5.dev",
+   "url": "https://ob5.dev/",
+   "inLanguage": "de-DE",
+   "publisher": {
+    "@id": "https://ob5.dev/#org"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://ob5.dev/#webpage",
+   "url": "https://ob5.dev/",
+   "name": "ob5.dev",
+   "description": "ob5.dev ist die Entwicklungs- und Dienst-Domain der WEBGUARDS UG (haftungsbeschränkt) in Rostock.",
+   "inLanguage": "de-DE",
+   "isPartOf": {
+    "@id": "https://ob5.dev/#website"
+   },
+   "publisher": {
+    "@id": "https://ob5.dev/#org"
+   },
+   "about": {
+    "@id": "https://ob5.dev/#org"
+   }
+  }
+ ]
+}
 </script>
 </head>
 <body>
