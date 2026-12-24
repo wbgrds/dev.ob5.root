@@ -1,6 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /_includes/
-Disallow: /404.html
 
 Sitemap: https://ob5.dev/sitemap.xml
