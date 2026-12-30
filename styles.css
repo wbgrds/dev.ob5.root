@@ -37,5 +37,7 @@ footer nav{margin-bottom:6px}
 footer nav a{margin:0 6px}
 .logo.klein{width:150px;margin:0 auto 22px}
 .karte.text .host{color:var(--mut);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem;margin:0 0 18px}
+.logo.dev{width:231px}
+.logo.dev.klein{width:173px}
 .karte.text ul{margin:0 0 10px;padding-left:1.2em}
 .karte.text code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:var(--sanft);border-radius:4px;padding:1px 5px}
